@@ -7,6 +7,10 @@ Navigator 라이브러리는 `멀티 모듈 간의 화면 이동`을 유연하�
 - Activity/Fragment to Activity
 - Fragment (TBD)
 
+## Architecture
+
+<img src="https://github.com/Pluu/Navigator/blob/master/art/architecture.png" />
+
 ## Multi module sample
 
 ```
@@ -26,7 +30,3 @@ project
 │
 └──core-android : Utility
 ```
-
-## Architecture
-
-<img src="https://github.com/Pluu/Navigator/blob/master/art/architecture.png" />
